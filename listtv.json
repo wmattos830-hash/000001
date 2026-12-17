@@ -1,0 +1,41 @@
+{
+  "name": "Minhas playlists",
+  "playlists": [
+    {
+      "title": "O Pequeno Urso",
+      "videos": [
+        {
+          "id": "BBaIvMEp6B8"
+        },
+        {
+          "id": "fhAEwnhV-KI"
+        },
+        {
+          "id": "0YoKzjeJw4I"
+        },
+        {
+          "id": "i5fHaaEQoKQ"
+        }
+      ]
+    },
+    {
+      "title": "Denis e Feroz",
+      "videos": [
+        {
+          "id": "YxAQXhcQf7M"
+        },
+        {
+          "id": "Nw6-JPMdzc4"
+        }
+      ]
+    },
+    {
+      "title": "Rupert",
+      "videos": [
+        {
+          "id": "X5sENGcyHsI"
+        }
+      ]
+    }
+  ]
+}
